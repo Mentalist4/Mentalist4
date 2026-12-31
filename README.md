@@ -8,7 +8,7 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 
 ### 🛠️ Herramientas y Tecnologías
 KALI(https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Kali Linux](img.shields.io/badge/Nombre-green)
+![Kali Linux](https://img.shields.io/badge/Nombre-green)
 ![Metasploit](img.shields.io/badge/Nombre-green)
 ![Nmap](img.shields.io/badge/Nombre-green)
 ![Python](img.shields.io/badge/Nombre-green)
@@ -39,12 +39,6 @@ KALI(https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kal
 - 📌 **[pentesting-methodology-notes](https://github.com/Mentalist4/pentesting-methodology-notes)**: Apuntes estructurados, guías conceptuales y cheatsheets por fases de auditoría.
 - 📌 **[tryhackme-technical-writeups](https://github.com/Mentalist4/tryhackme-technical-writeups)**: Informes técnicos de laboratorios públicos con análisis de vulnerabilidades y remediación.
 - 📌 **[sec-automation-scripts](https://github.com/Mentalist4/sec-automation-scripts)**: Herramientas ligeras en Python para apoyar el flujo de trabajo en pentesting.
-
----
-
-### 🏆 Progreso en TryHackMe
-![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/Mentalist4.png)
-*(Nota: Si usas tu ID numérico de THM, la URL es `https://tryhackme-badges.s3.amazonaws.com/TU_ID.png`)*
 
 ---
 
