@@ -8,12 +8,12 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 
 ### 🛠️ Herramientas y Tecnologías
 
-![Kali Linux](https://shields.io)
-![Metasploit](https://shields.io)
-![Nmap](https://shields.io)
-![Python](https://shields.io)
-![Java](https://shields.io)
-![Bash](https://shields.io)
+![Kali Linux](img.shields.io/badge/Nombre-green)
+![Metasploit](img.shields.io/badge/Nombre-green)
+![Nmap](img.shields.io/badge/Nombre-green)
+![Python](img.shields.io/badge/Nombre-green)
+![Java](img.shields.io/badge/Nombre-green)
+![Bash](img.shields.io/badge/Nombre-green)
 
 
 ---
