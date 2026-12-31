@@ -9,11 +9,11 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 ### 🛠️ Herramientas y Tecnologías
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Nombre-green)
-![Metasploit](img.shields.io/badge/Nombre-green)
-![Nmap](img.shields.io/badge/Nombre-green)
-![Python](img.shields.io/badge/Nombre-green)
-![Java](img.shields.io/badge/Nombre-green)
-![Bash](img.shields.io/badge/Nombre-green)
+![Metasploit](https://img.shields.io/badge/Nombre-green)
+![Nmap](https://img.shields.io/badge/Nombre-green)
+![Python](https://img.shields.io/badge/Nombre-green)
+![Java](https://img.shields.io/badge/Nombre-green)
+![Bash](https://img.shields.io/badge/Nombre-green)
 
 
 ---
