@@ -51,12 +51,6 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 ### 📊 Progreso y Estadísticas en TryHackMe
 
 <a href="https://tryhackme.com" target="_blank">
-  <!-- PEGA AQUÍ LA ETIQUETA <img src="..."> QUE COPIASTE DE STATIC BADGE -->
-</a>
-
-### 📊 Progreso y Estadísticas en TryHackMe
-
-<a href="https://tryhackme.com" target="_blank">
   <img src="https://cdn-images.tryhackme.com/public-profile/reonaru/badge-dark-94543599bd2f.png" alt="reonaru's TryHackMe badge." width="400">
 </a>
 
