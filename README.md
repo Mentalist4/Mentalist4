@@ -7,7 +7,7 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 ---
 
 ### 🛠️ Herramientas y Tecnologías
-
+KALI(https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Kali Linux](img.shields.io/badge/Nombre-green)
 ![Metasploit](img.shields.io/badge/Nombre-green)
 ![Nmap](img.shields.io/badge/Nombre-green)
