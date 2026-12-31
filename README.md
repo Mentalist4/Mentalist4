@@ -8,12 +8,11 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 
 ### 🛠️ Herramientas y Tecnologías
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Nombre-green)
-![Metasploit](https://img.shields.io/badge/Nombre-green)
-![Nmap](https://img.shields.io/badge/Nombre-green)
-![Python](https://img.shields.io/badge/Nombre-green)
-![Java](https://img.shields.io/badge/Nombre-green)
-![Bash](https://img.shields.io/badge/Nombre-green)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-00599C?style=for-the-badge&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 
 ---
