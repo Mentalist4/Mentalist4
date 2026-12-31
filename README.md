@@ -6,6 +6,18 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 
 ---
 
+### 🛠️ Herramientas y Tecnologías
+
+![Kali Linux](https://shields.io)
+![Metasploit](https://shields.io)
+![Nmap](https://shields.io)
+![Python](https://shields.io)
+![Java](https://shields.io)
+![Bash](https://shields.io)
+
+
+---
+
 ### 🎯 Enfoque Actual
 - 🔭 Formándome activamente en **Penetration Testing & Offensive Security** a través de laboratorios prácticos en TryHackMe.
 - 🧠 Aplicando metodología científica a cada fase de auditoría: Reconocimiento, Enumeración, Explotación, Post-Explotación y Documentación.
