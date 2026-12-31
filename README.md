@@ -21,7 +21,7 @@ Apasionado por el pensamiento analítico, la resolución de problemas complejos 
 ### 🎯 Enfoque Actual
 - 🔭 Formándome activamente en **Penetration Testing & Offensive Security** a través de laboratorios prácticos en TryHackMe.
 - 🧠 Aplicando metodología científica a cada fase de auditoría: Reconocimiento, Enumeración, Explotación, Post-Explotación y Documentación.
-- 🐍 Desarrollando scripts en **Python** para automatizar tareas repetitivas de enumeración y análisis.
+- 🐍🐧 Desarrollando scripts en **Python y Bash** para automatizar tareas de enumeración, escaneo y flujo de trabajo en entornos Linux.
 - 📚 Creando guías didácticas y hojas de ruta conceptuales para estudiantes que inician en ciberseguridad.
 
 ---
